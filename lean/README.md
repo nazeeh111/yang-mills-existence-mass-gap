@@ -1,4 +1,39 @@
-# Formal scope
+# Formal scope and replay
+
+This release has 34 local Lean source files and 147 distinct scheduled axiom reports. The declared dependencies in the recorded build are drawn from the standard Lean axioms *propext*, *Classical.choice* and *Quot.sound*. The local project contains no added axioms or admitted proofs. The following modules cover parts of the analytic arguments, with the input assumptions visible in each statement. A local build does not verify the external gauge-theory construction, its physical interpretation, or the missing positive threshold.
+
+The toolchain and manifest pin Lean and mathlib at 4.19.0. With the toolchain available, run these commands from this directory.
+
+~~~sh
+lake exe cache get
+cd ..
+python3 verify.py --inventory-only --lean
+~~~
+
+For a single declaration use the corresponding file with *lake env lean* after building its imports. The [release inventory](../audit/release.json) lists the per-file report counts. The source and evidence review of the separate upstream project is [here](../audit/sources.md).
+
+## Added modules
+
+| Module | Reports | Mathematical scope |
+|---|---:|---|
+| [AdaptiveWilson](AdaptiveWilson.lean) | 5 | Inserting transport factors into a group word, bounding the resulting loss and estimating tree errors. |
+| [AlternatingLinks](AlternatingLinks.lean) | 3 | Logarithmic determinant bound on singular values under explicit entry inequalities. |
+| [ConformalBand](ConformalBand.lean) | 6 | Norm estimates and iteration for a positive quadratic form, a symmetric operator and a skew operator satisfying the two indicated commutator hypotheses. |
+| [CutoffComparison](CutoffComparison.lean) | 4 | Accumulation of errors in cutoff comparisons, a bounded-rank consequence and a heat-trace step. |
+| [ForestSpectrum](ForestSpectrum.lean) | 6 | Two-sided low-weight bounds from two-sided inverse-square heat decay for finite measures, with the zero atom treated separately. |
+| [LevelResponse](LevelResponse.lean) | 3 | Signed interpolation over a cell, telescoping and an integral of the level response under a derivative hypothesis. |
+| [MagneticFloor](MagneticFloor.lean) | 3 | Counting and inversion inequalities for a magnetic lower bound. |
+| [PerimeterOffsets](PerimeterOffsets.lean) | 5 | Noncommuting boundary offsets, triangular change of variables and the scale estimate. |
+| [ShapeRigidity](ShapeRigidity.lean) | 7 | Analytic orders of vanishing and their propagation through the specified inequalities. |
+| [ShearFlux](ShearFlux.lean) | 9 | Four-dimensional component identities for the curl and translation flux at the level of finite jets. |
+| [SpatialCube](SpatialCube.lean) | 2 | A pointwise bound and its passage to a spatial cube under the conditions in the module. |
+| [StressContractions](StressContractions.lean) | 6 | Finite-rank Lorentz contraction identities, scalar coefficients after two divergences and the algebra in the differential inequalities. |
+| [WallPrediction](WallPrediction.lean) | 5 | The transverse polarization, summability transfer, finite probability score and discrete strip minimization. |
+| [WilsonCounts](WilsonCounts.lean) | 5 | Dimension, rank, cost and averaged-cost inequalities in the counting argument. |
+| [WindowPropagation](WindowPropagation.lean) | 2 | Relative lower-bound propagation through the specified sequence of ultraviolet windows. |
+| [WindowTransfer](WindowTransfer.lean) | 8 | Chebyshev lower bound and spectral passage for a signed-energy variable with a positive measure. |
+
+## Earlier builds and proofs
 
 ## Ward comparison
 

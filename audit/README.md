@@ -1,0 +1,26 @@
+# Verification and scope
+
+**The full problem is open.** A theorem in a specified model, a conditional implication and a numerical pilot are recorded separately. None of these checks is an award, human peer review or an arXiv submission.
+
+## Checked inventory
+
+The snapshot includes 55 standalone AMS articles, 950 rendered pages, 97 finite control programs, and 147 local axiom reports across 34 Lean files. The eight earlier articles and historical experimental data retain their original scope.
+
+## What to replay
+
+1. Use the [release inventory](release.json) and run `python3 verify.py` from the repository root. This verifies SHA-256 digests, checks each listed AMS archive against its working source, scans local Lean declarations and reruns the top-level Python controls independently, in isolated Python processes. The tests include exact rational and finite enumerations, negative controls, and floating-point comparisons. Their logs identify individual counts. They are checks on a proof, and some test only special cases or algebraic normalizations.
+2. The [paper builder](../paper/build.py) compiles each AMS source in an empty directory from the archive, without shell escape. Use `python3 verify.py --inventory-only --papers` to check the sources with a local TeX installation. With the release TeX Live 2026 environment, use `--match` to compare regenerated PDFs byte for byte. Page review used rendered pages, including revised pages. Diagnostics for unresolved references, overfull or underfull boxes, missing characters and package warnings are fatal. The original eight non-AMS articles are preserved with their historical verification scope.
+3. For the [local Lean project](../lean/README.md) first obtain Lean 4.19.0 and the pinned dependencies and cache indicated there. Run `python3 verify.py --inventory-only --lean` from here to build in a fresh directory. This check rejects modified tracked dependency sources, a wrong dependency revision, diagnostics, missing or duplicate axiom reports and extra axioms. The verification is for the local modules. The [assessment audit](sources.md) describes the separate upstream build records and the limits of our own source check.
+4. See the [earlier project record](../earlier-investigation.md) for the preexisting C++ experiments, numerical settings and archived data. No new proof uses a fitted exponential from these runs. The current release does not claim a fresh replay of every historical simulation.
+
+## Checks by independent agents
+
+The [review folder](reviews/) contains technical returns from separate Codex agents, including objections to intermediate versions, corrected bounds, adversarial tests and in many cases standalone code. Paths beginning with `work/` and snapshot identifiers in these records describe the review workspace. The stable artifacts are the final [papers](../research-index.md), the checks in the repository root and the [Lean sources](../lean/). Earlier snapshot hashes can intentionally differ from the final manuscript after corrections. Review notes are preserved as evidence of what was checked, including any narrower scope or open item. They should be read alongside the final statements.
+
+* The [slab review](reviews/dilation-slab-return.md) and [charge review](reviews/dilation-charge-return.md) test the complex continuation and the common polynomial domain. The [band review](reviews/dilation-band-return.md) caught a missing power of the energy cutoff in the norm iteration. The corrected constant is $\max(e^{-1},e^{-2})$. The [short-interval and mixed-field review](reviews/dilation-short-return.md) covers the strengthening and a sign correction in the improvement trace.
+* The [radial](reviews/ir2-radial-return.md), [tensor](reviews/ir2-tensor-return.md), [full argument](reviews/ir2-full-return.md), [first derivative](reviews/ir2-derivative-return.md) and [boundary](reviews/ir2-edge-return.md) checks distinguish the hypothesis on the stress from a conclusion about the entire massless subspace. The exact finite tests exercise the Lorentz action, contractions, mixed terms, interval iteration and asymptotic coefficients.
+* The [local comparison](reviews/uvlocal-return.md) and [propagation](reviews/uvpropagate-return.md) reviews check the transition from fixed shapes to a power separation. The [source audit](uv-log-check.md) spells out the required finite-cutoff estimates and why the signed residual is needed.
+* The [Wilson source](reviews/wall-pin-return.md) and [rate](reviews/wall-rate-return.md) reviews test uniformity through coordinate ties, phase selection, prediction norms and a conditional variance bound. The [charge](reviews/charge-analytic-return.md) and [grid](reviews/charge-grid-return.md) reviews check the independent three-time test.
+* The [plaquette comparison](reviews/plane-covers-return.md), [forest geometry](reviews/forest-link-return.md) and [forest spectrum](reviews/forest-spin-return.md) reviews test actual Wilson estimates and their distinction from comparison models.
+
+The remaining obstruction has physical units. One needs a strictly positive gap on the selected limiting vacuum complement for every group, including the exclusion of arbitrarily small positive timelike masses. See the [exact tests](../README.md).

@@ -1,5 +1,5 @@
 name = "rectangular-weights"
-defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum"]
+defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction"]
 
 [[lean_lib]]
 name = "RectangularWeights"
@@ -56,3 +56,51 @@ name = "WardStrip"
 
 [[lean_lib]]
 name = "WardSpectrum"
+
+[[lean_lib]]
+name = "ShearFlux"
+
+[[lean_lib]]
+name = "MagneticFloor"
+
+[[lean_lib]]
+name = "WindowTransfer"
+
+[[lean_lib]]
+name = "ShapeRigidity"
+
+[[lean_lib]]
+name = "WilsonCounts"
+
+[[lean_lib]]
+name = "AlternatingLinks"
+
+[[lean_lib]]
+name = "LevelResponse"
+
+[[lean_lib]]
+name = "PerimeterOffsets"
+
+[[lean_lib]]
+name = "CutoffComparison"
+
+[[lean_lib]]
+name = "ForestSpectrum"
+
+[[lean_lib]]
+name = "AdaptiveWilson"
+
+[[lean_lib]]
+name = "SpatialCube"
+
+[[lean_lib]]
+name = "WindowPropagation"
+
+[[lean_lib]]
+name = "ConformalBand"
+
+[[lean_lib]]
+name = "StressContractions"
+
+[[lean_lib]]
+name = "WallPrediction"
