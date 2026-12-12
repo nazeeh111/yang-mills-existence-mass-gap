@@ -4,7 +4,7 @@
 
 ## Checked inventory
 
-The snapshot includes 55 standalone AMS articles, 950 rendered pages, 97 finite control programs, and 147 local axiom reports across 34 Lean files. The eight earlier articles and historical experimental data retain their original scope.
+The snapshot includes 61 standalone AMS articles, 1052 rendered pages, 104 finite control programs, and 163 local axiom reports across 38 Lean files. The eight earlier articles and historical experimental data retain their original scope.
 
 ## What to replay
 
@@ -19,6 +19,8 @@ The [review folder](reviews/) contains technical returns from separate Codex age
 
 * The [slab review](reviews/dilation-slab-return.md) and [charge review](reviews/dilation-charge-return.md) test the complex continuation and the common polynomial domain. The [band review](reviews/dilation-band-return.md) caught a missing power of the energy cutoff in the norm iteration. The corrected constant is $\max(e^{-1},e^{-2})$. The [short-interval and mixed-field review](reviews/dilation-short-return.md) covers the strengthening and a sign correction in the improvement trace.
 * The [radial](reviews/ir2-radial-return.md), [tensor](reviews/ir2-tensor-return.md), [full argument](reviews/ir2-full-return.md), [first derivative](reviews/ir2-derivative-return.md) and [boundary](reviews/ir2-edge-return.md) checks distinguish the hypothesis on the stress from a conclusion about the entire massless subspace. The exact finite tests exercise the Lorentz action, contractions, mixed terms, interval iteration and asymptotic coefficients.
+* The [improved charge](reviews/improved-charge-return.md), [Euclidean transfer](reviews/improved-euclidean-return.md), [transverse comparison](reviews/transverse-weight-return.md), [flatness iteration](reviews/sharp-boundary-law-return.md) and [filter removal](reviews/sharp-boundary-limits-return.md) reviews distinguish fixed-order estimates from the remaining interval question. The [quadratic transfer](reviews/casimir-transfer-return.md) and [Maxwell example](reviews/casimir-charge-return.md) test the separate algebraic result.
+* The [quotient spectrum](reviews/quotient-spectra-return.md) and [decoding](reviews/quotient-slope-return.md) reviews check sector multiplicities, transfer and the scope of the weak-coupling slopes.
 * The [local comparison](reviews/uvlocal-return.md) and [propagation](reviews/uvpropagate-return.md) reviews check the transition from fixed shapes to a power separation. The [source audit](uv-log-check.md) spells out the required finite-cutoff estimates and why the signed residual is needed.
 * The [Wilson source](reviews/wall-pin-return.md) and [rate](reviews/wall-rate-return.md) reviews test uniformity through coordinate ties, phase selection, prediction norms and a conditional variance bound. The [charge](reviews/charge-analytic-return.md) and [grid](reviews/charge-grid-return.md) reviews check the independent three-time test.
 * The [plaquette comparison](reviews/plane-covers-return.md), [forest geometry](reviews/forest-link-return.md) and [forest spectrum](reviews/forest-spin-return.md) reviews test actual Wilson estimates and their distinction from comparison models.

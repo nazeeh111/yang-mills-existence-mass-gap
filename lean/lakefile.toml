@@ -1,5 +1,5 @@
 name = "rectangular-weights"
-defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction"]
+defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction", "InfraredDoubling", "TransverseWeight", "SpectralFlatness", "CasimirBoundary"]
 
 [[lean_lib]]
 name = "RectangularWeights"
@@ -104,3 +104,15 @@ name = "StressContractions"
 
 [[lean_lib]]
 name = "WallPrediction"
+
+[[lean_lib]]
+name = "InfraredDoubling"
+
+[[lean_lib]]
+name = "TransverseWeight"
+
+[[lean_lib]]
+name = "SpectralFlatness"
+
+[[lean_lib]]
+name = "CasimirBoundary"
