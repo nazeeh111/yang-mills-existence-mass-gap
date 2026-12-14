@@ -126,7 +126,7 @@ def lean(lake):
                                  cwd=parent, text=True)
         check(not status, "Changed dependency " + pkg["name"])
     expected = sum(p.read_text().count("#print axioms") for p in source.glob("*.lean"))
-    with TemporaryDirectory(prefix=".lean-verify-", dir=BASE) as temp:
+    with TemporaryDirectory(prefix=".lean-verify-", dir=BASE, ignore_cleanup_errors=True) as temp:
         build = Path(temp)
         for p in [*source.glob("*.lean"), source / "lakefile.toml", source / "lake-manifest.json",
                   source / "lean-toolchain"]:

@@ -4,7 +4,7 @@
 
 ## Checked inventory
 
-The snapshot includes 61 standalone AMS articles, 1052 rendered pages, 104 finite control programs, and 163 local axiom reports across 38 Lean files. The eight earlier articles and historical experimental data retain their original scope.
+The snapshot includes 118 standalone AMS articles, 1997 rendered pages, 326 finite control programs, and 476 local axiom reports across 86 Lean files. The eight earlier articles and historical experimental data retain their original scope.
 
 ## What to replay
 
@@ -12,6 +12,8 @@ The snapshot includes 61 standalone AMS articles, 1052 rendered pages, 104 finit
 2. The [paper builder](../paper/build.py) compiles each AMS source in an empty directory from the archive, without shell escape. Use `python3 verify.py --inventory-only --papers` to check the sources with a local TeX installation. With the release TeX Live 2026 environment, use `--match` to compare regenerated PDFs byte for byte. Page review used rendered pages, including revised pages. Diagnostics for unresolved references, overfull or underfull boxes, missing characters and package warnings are fatal. The original eight non-AMS articles are preserved with their historical verification scope.
 3. For the [local Lean project](../lean/README.md) first obtain Lean 4.19.0 and the pinned dependencies and cache indicated there. Run `python3 verify.py --inventory-only --lean` from here to build in a fresh directory. This check rejects modified tracked dependency sources, a wrong dependency revision, diagnostics, missing or duplicate axiom reports and extra axioms. The verification is for the local modules. The [assessment audit](sources.md) describes the separate upstream build records and the limits of our own source check.
 4. See the [earlier project record](../earlier-investigation.md) for the preexisting C++ experiments, numerical settings and archived data. No new proof uses a fitted exponential from these runs. The current release does not claim a fresh replay of every historical simulation.
+
+5. Run `python3 -B -I -S moments/test_moments.py -v` to exercise the [separate finite scalar moment package](../moments/README.md). Its eleven tests are separate from the top-level control count.
 
 ## Checks by independent agents
 
@@ -24,5 +26,12 @@ The [review folder](reviews/) contains technical returns from separate Codex age
 * The [local comparison](reviews/uvlocal-return.md) and [propagation](reviews/uvpropagate-return.md) reviews check the transition from fixed shapes to a power separation. The [source audit](uv-log-check.md) spells out the required finite-cutoff estimates and why the signed residual is needed.
 * The [Wilson source](reviews/wall-pin-return.md) and [rate](reviews/wall-rate-return.md) reviews test uniformity through coordinate ties, phase selection, prediction norms and a conditional variance bound. The [charge](reviews/charge-analytic-return.md) and [grid](reviews/charge-grid-return.md) reviews check the independent three-time test.
 * The [plaquette comparison](reviews/plane-covers-return.md), [forest geometry](reviews/forest-link-return.md) and [forest spectrum](reviews/forest-spin-return.md) reviews test actual Wilson estimates and their distinction from comparison models.
+
+* For the [rotation argument](reviews/rotation-recheck-return.md) the Euclidean order and boost sign were checked together after revision. The [cell geometry](reviews/cell-lattice-return.md), [averaging](reviews/cell-average-return.md), [limits](reviews/cell-limit-return.md) and [pressure](reviews/cell-pressure-return.md) reports cover the sixteen-insertion test.
+* The [curl charge](reviews/curl-charge-return.md), [local detection](reviews/curl-local-return.md), [spectral calculation](reviews/curl-spectral-return.md), [combined argument](reviews/curl-combined-return.md) and [sharper estimate](reviews/curl-sharpened-return.md) treat the passage from the entire vacuum complement to a two-point lower bound. The field and rotation hypotheses remain explicit in Section 2.
+* The [reflection calculation](reviews/tilt-reflection-return.md), [entropy gain](reviews/tilt-gain-return.md), [column approximation](reviews/tilt-column-return.md), [phase comparison](reviews/tilt-continuity-return.md) and [direct contraction](reviews/tilt-direct-return.md) test the spatial reflection proof. It uses the exponential of a sum when matching to the vacuum family. The product identity is used on the thermal space where the separated lifts commute.
+* The [array](reviews/nuclear-array-return.md), [singular values](reviews/nuclear-finite-return.md) and [graph limit](reviews/nuclear-graph-return.md) checks cover the nuclearity comparison. The [Fourier](reviews/mag-fourier-return.md), [gluing](reviews/mag-glue-return.md) and [splitting](reviews/mag-split-return.md) reports address the finite-flux classification.
+
+See the [contribution records](credits.md) for the allocation of work and review. The [research index](../research-index.md) distinguishes theorems within comparison models, sufficient conditions and consequences of estimates on a Wilson trajectory.
 
 The remaining obstruction has physical units. One needs a strictly positive gap on the selected limiting vacuum complement for every group, including the exclusion of arbitrarily small positive timelike masses. See the [exact tests](../README.md).

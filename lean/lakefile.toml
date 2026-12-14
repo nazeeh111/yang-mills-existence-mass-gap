@@ -1,5 +1,5 @@
 name = "rectangular-weights"
-defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction", "InfraredDoubling", "TransverseWeight", "SpectralFlatness", "CasimirBoundary"]
+defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction", "InfraredDoubling", "TransverseWeight", "SpectralFlatness", "CasimirBoundary", "SliceLocality", "CurrentMoments", "VirialSample", "PositiveRays", "CurvatureAverages", "AngularDefect", "RelativeTrace", "SmoothGauge", "RotationGap", "PolarDomain", "DetectorBounds", "PosteriorInformation", "ShellTransmission", "LocalEnergy", "WilsonCell", "CurlWeight", "PeriodicPressure", "StressHeat", "StressMoments", "ConeTail", "LangevinWaves", "LocalComparison", "PressurePhases", "ResidualEntropy", "SurfaceStatic", "DilutePressure", "PosteriorDistance", "HistoryInformation", "StressIndependence", "NuclearObservations", "SurfaceEntropy", "PinskerTower", "ThermalSeparation", "ThermalCrossing", "AmplitudePressure", "SectorCap", "PhaseWords", "RankPressure", "ExactActivation", "LocalPreparations", "ResidualInformation", "OverlappingStrips", "AxialLifts", "VariationalWilson", "PhaseContinuity", "SpatialTilt", "MagneticPlateau", "ThermalNuclearity"]
 
 [[lean_lib]]
 name = "RectangularWeights"
@@ -116,3 +116,147 @@ name = "SpectralFlatness"
 
 [[lean_lib]]
 name = "CasimirBoundary"
+
+[[lean_lib]]
+name = "SliceLocality"
+
+[[lean_lib]]
+name = "CurrentMoments"
+
+[[lean_lib]]
+name = "VirialSample"
+
+[[lean_lib]]
+name = "PositiveRays"
+
+[[lean_lib]]
+name = "CurvatureAverages"
+
+[[lean_lib]]
+name = "AngularDefect"
+
+[[lean_lib]]
+name = "RelativeTrace"
+
+[[lean_lib]]
+name = "SmoothGauge"
+
+[[lean_lib]]
+name = "RotationGap"
+
+[[lean_lib]]
+name = "PolarDomain"
+
+[[lean_lib]]
+name = "DetectorBounds"
+
+[[lean_lib]]
+name = "PosteriorInformation"
+
+[[lean_lib]]
+name = "ShellTransmission"
+
+[[lean_lib]]
+name = "LocalEnergy"
+
+[[lean_lib]]
+name = "WilsonCell"
+
+[[lean_lib]]
+name = "CurlWeight"
+
+[[lean_lib]]
+name = "PeriodicPressure"
+
+[[lean_lib]]
+name = "StressHeat"
+
+[[lean_lib]]
+name = "StressMoments"
+
+[[lean_lib]]
+name = "ConeTail"
+
+[[lean_lib]]
+name = "LangevinWaves"
+
+[[lean_lib]]
+name = "LocalComparison"
+
+[[lean_lib]]
+name = "PressurePhases"
+
+[[lean_lib]]
+name = "ResidualEntropy"
+
+[[lean_lib]]
+name = "SurfaceStatic"
+
+[[lean_lib]]
+name = "DilutePressure"
+
+[[lean_lib]]
+name = "PosteriorDistance"
+
+[[lean_lib]]
+name = "HistoryInformation"
+
+[[lean_lib]]
+name = "StressIndependence"
+
+[[lean_lib]]
+name = "NuclearObservations"
+
+[[lean_lib]]
+name = "SurfaceEntropy"
+
+[[lean_lib]]
+name = "PinskerTower"
+
+[[lean_lib]]
+name = "ThermalSeparation"
+
+[[lean_lib]]
+name = "ThermalCrossing"
+
+[[lean_lib]]
+name = "AmplitudePressure"
+
+[[lean_lib]]
+name = "SectorCap"
+
+[[lean_lib]]
+name = "PhaseWords"
+
+[[lean_lib]]
+name = "RankPressure"
+
+[[lean_lib]]
+name = "ExactActivation"
+
+[[lean_lib]]
+name = "LocalPreparations"
+
+[[lean_lib]]
+name = "ResidualInformation"
+
+[[lean_lib]]
+name = "OverlappingStrips"
+
+[[lean_lib]]
+name = "AxialLifts"
+
+[[lean_lib]]
+name = "VariationalWilson"
+
+[[lean_lib]]
+name = "PhaseContinuity"
+
+[[lean_lib]]
+name = "SpatialTilt"
+
+[[lean_lib]]
+name = "MagneticPlateau"
+
+[[lean_lib]]
+name = "ThermalNuclearity"

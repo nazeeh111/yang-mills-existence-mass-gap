@@ -113,3 +113,8 @@ end StressContractions
 #print axioms StressContractions.derivative_bound
 #print axioms StressContractions.radial
 
+
+#print axioms StressContractions.diagonal
+#print axioms StressContractions.lower_upper
+#print axioms StressContractions.sign_pair
+#print axioms StressContractions.upper_lower

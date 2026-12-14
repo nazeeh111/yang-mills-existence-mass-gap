@@ -188,3 +188,10 @@ theorem signed_cell (F M : ℝ → ℕ → ℝ) (Φ φ : ℝ → ℝ) (r : ℕ) 
 end LevelResponse
 
 
+
+#print axioms LevelResponse.consecutive
+#print axioms LevelResponse.coupling_deriv
+#print axioms LevelResponse.segment_deriv
+#print axioms LevelResponse.signed_primitive
+#print axioms LevelResponse.sum_intervals
+#print axioms LevelResponse.unit_interval

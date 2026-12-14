@@ -1,6 +1,6 @@
 # Source and statement audit
 
-The target is [Jaffe and Witten, pp. 6–7](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) for every compact simple gauge group. The [Clay status](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) was checked on 12 December 2026. These notes record the scope of the sources inspected. They do not certify that every manuscript or revision worldwide has been located.
+The target is [Jaffe and Witten, pp. 6–7](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) for every compact simple gauge group. The [Clay status](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) was rechecked on 14 December 2026. These notes record the scope of the sources inspected. They do not certify that every manuscript or revision worldwide has been located.
 
 ## Construction used as an external input
 
@@ -26,5 +26,13 @@ To reproduce the source integrity check in a separate checkout of the upstream t
 * The [formal landscape](formal-landscape.md) traces additional Lean, Coq and other projects to their actual quantified goals, open assumptions or narrower objects. It also records test cases for continuum estimates. See the [additional review](scope-addendum.md) for further claim checks and spectral caveats. These are checks of specified versions, without an inference from unavailability or lack of peer review.
 * The [Kirk audit](kirk-scope.md) is limited to available records. The full version-four manuscript could not be obtained during the check. The December six-author [Bhattacharjee et al. record](https://www.preprints.org/manuscript/202611.1282/v4) also has a record-level qualification in the physics audit. A failed intermediate argument would not rule out a revision or decide the Clay problem.
 * The [graded hierarchy audit](uv-log-check.md) locates the station, signed comparison and extraction steps used in the scalar-pair paper. The proofs involving these source interfaces are mathematical arguments in the preprints. The external formalization does not certify our adaptations.
+
+## Further checks on 14 December 2026
+
+The [construction guide](https://github.com/yang-mills-group/YM/blob/319ecd5274241200b27bb5b143a59133fd670ea6/submissions/openai-20261028/docs/checks.md) distinguishes phase averaging from the selected scalar test domain, the registered operator content and translation charges. It explicitly excludes a mass gap from the combined claim. The geometric charges and the thermal lifts used in the new sufficient tests are additional application checks. The detailed source records above refer to the revisions named in each review.
+
+* The [Shoal project README](https://shoal.club/shoal/yang-mills-mass-gap/blob/main/README.md) was checked again. It records an open project. Reproducing the existence package does not establish a new spectral lower bound.
+* The [solidSF account, version 1.0.0, pp. 1–2](https://research.solidsf.com/yang-mills-paper.pdf#page=1) explicitly limits its claims to specific finite-volume Wilson results, abstract statements and negative controls. Its authors describe the unresolved uniform and continuum estimates and distinguish reported compilation from proof of the physical claim. This is a source review, without an independent build of their corpus.
+* The [review of Nair's result](physics-scope.md) concerns a theory in two spatial dimensions. The required spatial dimension is three. The [separate six-author record](https://www.preprints.org/manuscript/202611.1282/v4) concerns a test for SU(2). An implication requiring a small thermal ratio does not prove the needed upper estimate along the calibrated trajectory.
 
 The decisive requirement remains a strictly positive physical edge and a nontrivial finite-energy sector in a single admissible theory for each group. A sampler rate, a thermodynamic average over phases or the spectrum of charged sources alone does not answer that question.
