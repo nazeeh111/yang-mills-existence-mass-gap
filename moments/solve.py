@@ -117,7 +117,12 @@ def solve(raw):
         "exclusion": lower,
         "realization": upper,
     }
-    check.verify(raw, packet)
+    summary = check.verify(raw, packet)
+    if upper is not None:
+        check.require(
+            summary["moment_rank"] == summary["dimension"],
+            "constructed realization is not cyclic",
+        )
     return packet
 
 
@@ -129,4 +134,4 @@ if __name__ == "__main__":
         result = solve(check.read(args.question))
         print(json.dumps(result, indent=2))
     except (ValueError, OSError, ArithmeticError, RecursionError) as error:
-        parser.error(str(error))
+        parser.error(check.diagnostic(error))

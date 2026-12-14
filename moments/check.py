@@ -16,6 +16,18 @@ def require(ok, message):
         raise ValueError(message)
 
 
+def diagnostic(error):
+    """Distinguish conversion failures from mathematical exclusions."""
+    if isinstance(error, ValueError) and "integer string conversion" in str(error):
+        return (
+            f"Integer conversion limit reached ({sys.get_int_max_str_digits()} digits). "
+            "Even short inputs can generate long "
+            "certificate entries. No verdict. See moments/README.md for a bounded "
+            "per-process -X int_max_str_digits setting on both commands."
+        )
+    return str(error)
+
+
 def unique(pairs):
     obj = dict(pairs)
     require(len(obj) == len(pairs), "duplicate JSON field")
@@ -82,7 +94,7 @@ def digest(raw):
 
 
 def positive(matrix, label):
-    """Independent Schur test. A zero diagonal in a PSD matrix forces that row to vanish."""
+    """Check positive semidefiniteness and count the nonzero Schur pivots."""
     require(
         all(
             list(row) == list(col)
@@ -90,6 +102,7 @@ def positive(matrix, label):
         ),
         label + " is not symmetric",
     )
+    rank = 0
     while matrix:
         pivot, *row = matrix[0]
         require(
@@ -97,10 +110,21 @@ def positive(matrix, label):
         )
         rest = [line[1:] for line in matrix[1:]]
         if pivot:
+            rank += 1
             for i, u in enumerate(row):
                 for j, v in enumerate(row):
                     rest[i][j] -= u * v / pivot
         matrix = rest
+    return rank
+
+
+def support_moments(moments, tail):
+    """Derive the operator moments from the original request, never from the packet."""
+    if tail is None:
+        return moments
+    return [moments[0] + tail] + [
+        tail - sum(moments[1:k]) for k in range(1, len(moments) + 1)
+    ]
 
 
 def realize(proof, moments, tail, cap):
@@ -175,11 +199,8 @@ def exclude(proof, moments, tail):
         for j, b in enumerate(coef):
             for k, c in enumerate(factor):
                 expanded[i + j + k] += a * b * c
-    if tail is not None:
-        moments = [moments[0] + tail] + [
-            tail - sum(moments[1:k]) for k in range(1, len(moments) + 1)
-        ]
-    pairing = sum(c * moments[i] for i, c in enumerate(expanded))
+    y = support_moments(moments, tail)
+    pairing = sum(c * y[i] for i, c in enumerate(expanded))
     require(
         pairing < 0 and pairing == number(proof["pairing"]),
         "no verified negative pairing",
@@ -209,7 +230,18 @@ def verify(raw, packet):
         return {"status": status, "excluded_through": str(cap)}
     require(status == "compatible", "unknown status")
     hi, size = realize(upper, moments, tail, cap)
-    result = {"status": status, "realized_at": str(hi), "dimension": size}
+    # This Hankel matrix is the Gram matrix of v, Tv, ... . Its size
+    # is at least the ambient dimension, so it captures the entire cyclic span.
+    y = support_moments(moments, tail)
+    h = (len(y) + 1) // 2
+    rank = positive([y[i : i + h] for i in range(h)], "moment matrix")
+    require(rank <= size, "realization smaller than the moment rank")
+    result = {
+        "status": status,
+        "realized_at": str(hi),
+        "dimension": size,
+        "moment_rank": rank,
+    }
     if lower is not None:
         lo = exclude(lower, moments, tail)
         require(lo < hi and hi - lo <= cap / 2**bits, "invalid endpoint bracket")
@@ -233,7 +265,7 @@ def main():
             request_sha256=digest(raw),
         )
     except (ValueError, OSError, ArithmeticError, RecursionError) as error:
-        parser.error(str(error))
+        parser.error(diagnostic(error))
     print(json.dumps(result, sort_keys=True))
 
 

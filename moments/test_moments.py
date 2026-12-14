@@ -10,6 +10,7 @@ from fractions import Fraction as Q
 from itertools import pairwise, product
 from math import comb
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -83,6 +84,10 @@ class TestMoments(unittest.TestCase):
     def test_tail_sum_can_sharpen_the_endpoint(self):
         raw = example("boundary")
         self.assertEqual(verify(raw)["realized_at"], "3/4")
+        # The extra tail constraint supplies a second independent Gram column.
+        short = {"moments": [1, "1/2"], "cutoff": "3/4"}
+        self.assertEqual(verify(short)["moment_rank"], 1)
+        self.assertEqual(verify({**short, "tail_sum": "5/3"})["moment_rank"], 2)
         raw["cutoff"] = "74999999999999999999/100000000000000000000"
         self.assertEqual(verify(raw)["status"], "excluded")
         del raw["tail_sum"]
@@ -102,7 +107,42 @@ class TestMoments(unittest.TestCase):
         self.assertLess(10 * lo * lo - 12 * lo + 3, 0)
         self.assertGreater(10 * hi * hi - 12 * hi + 3, 0)
         self.assertLessEqual(hi - lo, Q(raw["cutoff"]) / 2 ** raw["bits"])
-        self.assertEqual(result["dimension"], 3)
+        # Three distinct nodes include zero, so the operator itself has rank two.
+        self.assertEqual((result["dimension"], result["moment_rank"]), (3, 3))
+
+    def test_moment_rank_is_independent_of_redundant_realization_states(self):
+        for raw, start, poles, rank in [
+            ({"moments": [1, 0, 0], "cutoff": 1}, [1, 0], [0, 1], 1),
+            (
+                {"moments": [1, "1/2"], "tail_sum": 1, "cutoff": "1/2"},
+                [1, 1],
+                ["1/2", "1/2"],
+                1,
+            ),
+            ({"moments": [0], "cutoff": 0, "bits": 48}, [0], [0], 0),
+        ]:
+            packet = solve(raw)
+            summary = check.verify(raw, packet)
+            self.assertEqual(
+                (summary["dimension"], summary["moment_rank"]), (rank, rank)
+            )
+            packet["realization"] = {
+                "at": raw["cutoff"],
+                "weights": [1] * len(start),
+                "start": start,
+                "operator": [
+                    [a if i == j else 0 for j in range(len(poles))]
+                    for i, a in enumerate(poles)
+                ],
+            }
+            result = check.verify(raw, packet)
+            self.assertEqual(
+                (result["dimension"], result["moment_rank"]), (len(start), rank)
+            )
+            # A redundant state still has to satisfy the entire operator bound.
+            packet["realization"]["operator"][-1][-1] = 2
+            with self.assertRaisesRegex(ValueError, "negative direction"):
+                check.verify(raw, packet)
 
     def test_zero_rank_singletons_and_singular_data(self):
         for m, cap, expected in [
@@ -207,6 +247,35 @@ class TestMoments(unittest.TestCase):
                 self.assertRaises(ValueError),
             ):
                 check.verify(raw, packet)
+
+    @unittest.skipUnless(hasattr(sys, "get_int_max_str_digits"), "CPython digit limit")
+    def test_short_inputs_can_exceed_the_conversion_limit_on_either_path(self):
+        # Use a deliberately low child-process threshold and a bounded ten-term example.
+        p = 10**16
+        m = [str(Q(1, i + 1) + Q(p + 1, p * (i + 1) + 1)) for i in range(10)]
+        child = [sys.executable, "-B", "-I", "-S", "-O"]
+        limited = [*child, "-X", "int_max_str_digits=640"]
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / "terms.json"
+            path.write_text(json.dumps({"moments": m, "cutoff": 1}))
+            certificate = subprocess.run(
+                [*child, HERE / "solve.py", path],
+                text=True,
+                capture_output=True,
+                check=True,
+            ).stdout
+            for args in ([HERE / "solve.py", path], [HERE / "check.py", path, "-"]):
+                failed = subprocess.run(
+                    [*limited, *args],
+                    input=certificate,
+                    text=True,
+                    capture_output=True,
+                    check=False,
+                )
+                self.assertEqual((failed.returncode, failed.stdout), (2, ""))
+                self.assertIn("No verdict", failed.stderr)
+                self.assertIn("int_max_str_digits", failed.stderr)
+                self.assertNotIn("Traceback", failed.stderr)
 
     def test_isolated_cli_and_failed_inputs(self):
         program = [sys.executable, "-B", "-I", "-S", "-O"]

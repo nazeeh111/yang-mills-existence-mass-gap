@@ -66,8 +66,33 @@ cutoff lies strictly above the first and at most the second.
 * Exit 0 means the result verified, including an exclusion. Malformed
   inputs or failed checks give exit 2 and a diagnostic on stderr. Compare
   the request and the named certificate field before regenerating anything.
-  The intended inputs are small rational examples. Very long integers
-  remain subject to the Python interpreter's conversion limits.
+  See [integer conversion limits](#integer-conversion-limits) if a
+  short request produces an unusually large certificate.
+
+### Integer conversion limits
+
+Even small inputs can produce long numerators or denominators during
+rational elimination. CPython's [integer conversion limit](https://docs.python.org/3/library/stdtypes.html#integer-string-conversion-length-limitation)
+applies both when **writing** a certificate and when **reading** it.
+The usual default is 4,300 decimal digits per integer. If either command
+reports `Integer conversion limit reached`, it exits 2 with empty stdout.
+There is no mathematical verdict. The programs never change this setting.
+
+For a reproducible scale example, let $p=10^{16}$ and take 24 moments
+$m_i=1/(i+1)+(p+1)/(p(i+1)+1)$ starting at zero, with cutoff one.
+These come from the sum of the laws of $U$ and $U^{p/(p+1)}$ for
+uniform $U$ on $[0,1]$. Each input numerator and denominator fits
+in 64 bits, yet an operator entry contains a 4,365-digit integer.
+
+For **this known example** saved as `request.json`, a finite per-process
+limit of 4,500 suffices. Set it on **both** commands. Larger jobs may
+need more resources. Keep a finite limit and use a smaller known case
+if the required size is unclear.
+
+~~~sh
+python3 -B -I -S -X int_max_str_digits=4500 moments/solve.py request.json |
+  python3 -B -I -S -X int_max_str_digits=4500 moments/check.py request.json -
+~~~
 
 ## Three calculations
 
@@ -158,6 +183,30 @@ Positive semidefiniteness is tested by exact Schur complements.
 A zero diagonal forces its whole row to vanish by the two-coordinate
 quadratic form. The checker rejects a nonzero such row. This also
 covers singular endpoint cases.
+
+### Moment rank and ambient dimension
+
+For a compatible witness, `dimension` is the size $q$ of the supplied
+operator. The checker computes `moment_rank` separately from the input.
+It uses the full Hankel matrix $H=[y_{i+j}]_{0\le i,j<h}$ where
+$h=\lfloor n/2\rfloor+1$ and $n$ is the highest order of $y$.
+When the question includes a tail sum, this is the transformed list
+**before** taking differences. The rank counts strictly positive
+Schur pivots with exact arithmetic.
+
+This is the Gram matrix of $v,Tv,\ldots,T^{h-1}v$ in the $D$ inner
+product. Since the certificate requires $q\le h$, these vectors span
+the cyclic space. The first dependence makes their span invariant
+under $T$. Hence the rank is the dimension visible from $v$.
+A zero eigenvalue can contribute a direction to this space.
+The zero measure has rank zero.
+
+The producer checks that it uses exactly this many dimensions. The
+independent checker also accepts valid redundant realizations within
+the size bound and checks positivity on **all** dimensions. For example,
+with identity weights, $T=\operatorname{diag}(0,1)$ and $v=(1,0)$
+realize moments $1,0,0$ at cutoff one. The checker reports dimension
+two and moment rank one. The extra direction contributes no mass.
 
 ### Construction, including even order and singular matrices
 
