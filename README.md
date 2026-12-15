@@ -125,6 +125,36 @@ A Gaussian chain attains the limiting coefficient. The unconditional spatial est
 
 A distinct [selected prediction test](paper/paired-walls.pdf) uses the same phase on all cylinders. Its finite covariance inequality has an exact remainder of three nonnegative terms. The physical test in Section 5 requires a strict upper bound on a variance-weighted covariance integral. The [stationary observation identity](paper/seam-pressure.pdf), [single-step reduction](paper/rank-one-transfer.pdf) and [stationary cylinder comparison](paper/cylinder-lines.pdf) require their own spectral matching in a continuum application.
 
+## A single time step and the order of limits
+
+The [one-step theorem](paper/temporal-gradients.pdf) replaces the additive test by a sequence of tests on individual bonds. Pair the two opposite steps between each successive pair of walls. Use the **actual marginal** of the original periodic system, integrating out the complementary arcs. Let $\kappa_j$ be the lower bound on the energy divided by variance for all gauge-invariant tests on bond $j$ in the prescribed band. The energy is twice the sum of the two spatial gradient energies plus the angular form of Section 1, which can also be omitted. Let $A_\beta$ be the Casimir factor of that paper. The norm of prediction through this one step is at most $(1+A_\beta^2\kappa_j/(2\beta))^{-1}$.
+
+Under the matching, continuity, totality and nontriviality assumptions of the final section of that paper, a sufficient **missing inequality** is
+
+$$
+\limsup_{n\to\infty}\limsup_{P\to\infty}\limsup_{\varepsilon\downarrow0}
+\frac1{nd}\sum_{j=0}^{nd/\varepsilon-1}
+\log\!\left(1+\frac{A_\beta^2\kappa_j}{2\beta}\right)>p_0 .
+$$
+
+The two sides have units of inverse length. A strict rate $E_*$ between $p_0$ and the smaller of the displayed upper limit and $\Lambda$ would imply a physical threshold at least $\sqrt{E_*^2-p_0^2}$. The agreement with the designated character must be checked in the same construction.
+
+The [fixed-size expansion](paper/transverse-edge.pdf) gives a positive first energy correction in a different limit. For each fixed spatial side $N$, fixed nonzero lattice momentum $p$ and fixed level index $j$, the energy in inverse time steps is
+
+$$
+ 2\operatorname{arsinh}\sqrt{\sum_i\sin^2(p_i/2)}
+   +\frac{\nu_j(v_p)-\mu_1}{N\beta^{1/3}}
+   +o_N(\beta^{-1/3}).
+$$
+
+The matrix-model coefficient has a positive lower bound even at unit speed. In the physical problem $N=P/\varepsilon$, the lattice momentum varies with $\varepsilon$, and the energy must be divided by $\varepsilon$. Even the displayed correction from a bounded coefficient would have physical size $O(1/(P\beta^{1/3}))$. The fixed-size remainder has no such uniform bound.
+
+## What the gauges control
+
+For fixed lattice data, [Gaussian frames](paper/gaussian-frames.pdf) give a simultaneous bound on link lengths at every threshold. For compact simply connected groups the sum of fourth powers is at most $C(E+H^{-1})$ in dimension three, with $E$ the sum of squared plaquette defects and $H$ the side in lattice units. In dimension four the weak fourth power is at most $C(E+1)$. The [continuum theorem](paper/global-gauges.pdf) treats classical connections on a smooth bundle. It gives a corresponding estimate with an explicit finite exceptional set and an optimal order of growth in curvature energy. Typical quantum fields need not satisfy a bounded classical energy condition.
+
+For the Wilson law, [first visits](paper/bridge-block.pdf), [dyadic transport](paper/dyadic-bridges.pdf) and [three replicas](paper/replica-bridges.pdf) give successive comparisons to the ground projection. In the last comparison the absolute logarithm of the ratio is bounded by $C H^3\beta^{-1/4}$ for compact connected semisimple groups at large $\beta$, $H\ge C\beta^{3/2}$ and powers at least $C\beta^{15/4}$. For nonzero momentum there is a [translated endpoint comparison](paper/moving-front.pdf) with a [variance bound for strips](paper/translated-strip.pdf). Under the indicated growth assumptions the translation has logarithmic cost $C H^3\beta^{-1/2}(\log\beta)^{9/2}$. These costs grow when the regulator is removed on the logarithmically tuned sequence. Neither bound supplies the strict physical inequality above.
+
 ## Observation estimates for the pressure
 
 The [common observation formula](paper/common-observations.pdf) uses identical records on a connected temporal cover and disjoint copies. It controls both ends of a signed integral. The [local inverse](paper/plaquette-inverse.pdf) and [winding bound](paper/bianchi-winding.pdf) account for the central ambiguity and the differential of the plaquette map. [Finite quotient observations](paper/finite-quotient.pdf), [sublinear precision](paper/sublinear-pressure.pdf) and [sparse line transports](paper/tree-pressure.pdf) reduce the remaining interval further under their respective size and coupling hypotheses.

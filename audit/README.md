@@ -4,7 +4,7 @@
 
 ## Checked inventory
 
-The snapshot includes 146 standalone AMS articles, 2477 rendered pages, 447 finite control programs, and 742 local axiom reports across 114 Lean files. The eight earlier articles and historical experimental data retain their original scope.
+The snapshot includes 155 standalone AMS articles, 2670 rendered pages, 522 finite control programs, and 857 local axiom reports across 123 Lean files. The eight earlier articles and historical experimental data retain their original scope.
 
 ## What to replay
 
@@ -67,3 +67,11 @@ python3 -I -B horizon_bridge_check.py
 python3 -I -B horizon_matching_audit.py
 python3 -I -B compressed_path_check.py
 ~~~
+
+## Gauge estimates and nonzero momentum
+
+For the [lattice gauges](../paper/gaussian-frames.pdf) see the independent checks on [the frame law](reviews/frames-final-orbit-return.md), [energy covers and lifting](reviews/frames-final-hodge-return.md), [projected singular sets](reviews/frames-final-pressure-return.md) and [sharpness](reviews/frames-final-spatial-return.md). The final statement selects one connected component of the total space throughout. Concatenating independent copies of an input Gaussian field allows any prescribed finite set of exponents in the three-dimensional comparison.
+
+The [continuum argument](../paper/global-gauges.pdf) has separate reviews for [homogeneous lifting](reviews/global-final-pressure-return.md), [compressed frames](reviews/global-final-orbit-return.md), [small energy](reviews/small-frame-return.md) and [lower bounds](reviews/global-final-spatial-return.md). The deterministic choice of geometric centers is restricted to the critical domain dimension with matching exponent. The stronger lower estimate in the final text uses the lower limit of the high thresholds as well as the upper limit. The two source tests originally called lift_general_check.py are included as [the frame tests](../lift_general_check.py) and [the projection tests](../lift_general_profile_check.py).
+
+The [time-bond proof](../paper/temporal-gradients.pdf) received separate [angular](reviews/temporal-horizontal-return.md) and [contraction](reviews/bond-contraction-return.md) checks. The [momentum calculation](../paper/transverse-edge.pdf) uses the [mixed Fourier comparison](reviews/velocity-orbit-return.md), with additional [fast-variable](reviews/transverse-fast-return.md) and [shell](reviews/transverse-shells-return.md) reviews. The [replica argument](reviews/replica-causal-lead-return.md) checks a comparison at finite regulators. The [independent control of the Lean log parser](test_lean_log.py) covers both standard-dependency and zero-dependency messages and deliberate invalid reports.

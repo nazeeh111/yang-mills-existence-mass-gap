@@ -55,3 +55,15 @@ The Wilson specialist developed the positive expansion of a convexity correction
 ## Thermal pressure from sparse observations of open Wilson lines, December 14, 2026
 
 The Wilson specialist developed the sparse line comparison, ordered commutator control, radial correction, tree and corner estimates, and the sharpness example. The lead provided the common-record identity. Companion pressure papers supplied the simultaneous plaquette and weighted covariance comparisons. The three independent reviewers provided checks on the listed steps.
+
+## Uniform estimates for Wilson transfer bridges and strip variances, December 15, 2026
+
+The Wilson specialist developed the bridge comparison, raw endpoint rotation, connected dual correction, variable-speed interpolation and the column projection method for arbitrary invariant strip functions. The lead developed the Gaussian frame bounds and supplied the local result for prescribed radii. The pressure specialist supplied a sharper separate one-link comparison for the additive class. The Hodge specialist checked the hitting induction, endpoint inequality and repeated-miss powers, the dynamics specialist checked the column and skeleton arguments, and the pressure specialist and lead independently checked the geometry and central lift.
+
+## Dyadic gauge estimates and powers of the Wilson transfer, December 15, 2026
+
+The Wilson specialist developed the parallel-path fan, dyadic transport interpolation, adaptive terminal weights, central propagation, transfer normalization, and multilevel visit comparison. The Hodge specialist identified the shorter coloring, supplied the higher-moment witness method and sharpened the spatial threshold, then checked the generalized power proof. The lead contributed the simultaneous Gaussian lifting bound. The dynamics specialist checked periodic offset bookkeeping, localized averaging and terminal weights. The pressure specialist checked the graph correction, common factors and quotient exponents.
+
+## Three replicas and a subvolume bound for the Wilson transfer, December 15, 2026
+
+The Wilson specialist introduced the three-copy argument with repeated endpoints, signed rotations, radial cutoff and cross-ratio comparison, the dyadic spatial gauge construction, and the two finite kinetic obstructions. The Hodge specialist introduced the predictable Fourier gauges and exact raw temporal substitutions, identified the sixth-moment regime and sharpened the witness estimates to attain the stated lengths and exponent. The lead supplied the Gaussian frame theorem and checked the combined argument. The pressure specialist audited the temporal rotation and triangular Haar disintegration. The dynamics specialist checked the higher moments, trace with reversed factors, change of the entire suffix and the time and spatial thresholds.
