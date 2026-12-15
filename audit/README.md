@@ -4,7 +4,7 @@
 
 ## Checked inventory
 
-The snapshot includes 118 standalone AMS articles, 1997 rendered pages, 326 finite control programs, and 476 local axiom reports across 86 Lean files. The eight earlier articles and historical experimental data retain their original scope.
+The snapshot includes 128 standalone AMS articles, 2178 rendered pages, 375 finite control programs, and 559 local axiom reports across 96 Lean files. The eight earlier articles and historical experimental data retain their original scope.
 
 ## What to replay
 
@@ -35,3 +35,18 @@ The [review folder](reviews/) contains technical returns from separate Codex age
 See the [contribution records](credits.md) for the allocation of work and review. The [research index](../research-index.md) distinguishes theorems within comparison models, sufficient conditions and consequences of estimates on a Wilson trajectory.
 
 The remaining obstruction has physical units. One needs a strictly positive gap on the selected limiting vacuum complement for every group, including the exclusion of arbitrarily small positive timelike masses. See the [exact tests](../README.md).
+
+## Pressure bound at low temperature
+
+* The [band transfer](reviews/diagonal-transfer-return.md), [upper](reviews/diagonal-upper-return.md), [pressure](reviews/diagonal-final-return.md) and [lower](reviews/diagonal-lower-return.md) checks cover the diagonal calculation and its corrected information identities. The [spatial filter](reviews/crossing-filter-return.md), [two boundaries](reviews/crossing-wall-return.md), [smaller square](reviews/crossing-square-return.md) and [aggregate](reviews/crossing-aggregate-return.md) concern additional hypotheses in the earlier comparison of two residual limits.
+* The [slit](reviews/cusp-analytic-return.md), [transfer](reviews/cusp-transfer-return.md) and [limit](reviews/cusp-limits-return.md) reports concern the sharp analytic obstruction. The [operator](reviews/staggered-operator-return.md), [lattice](reviews/staggered-geometry-return.md), [spectral limit](reviews/staggered-limits-return.md) and [combined](reviews/staggered-lead-return.md) reports treat the sixth spectral moment, use of both orientations and extraction over cover degrees.
+* For [the angular proof](../paper/angular-pressure.pdf), compare the [frame](reviews/barrier-frame-return.md), [contact](reviews/barrier-contact-return.md) and [polynomial](reviews/barrier-angular-return.md) reviews with the [final argument](reviews/angular-pressure-contact-return.md) and [limits](reviews/angular-pressure-limits-return.md). The plus sign in equation (5.5) corrects the earlier draft. The final discussion of Theorem 4.2 of the cover paper now states explicitly where the Haar pressure bound is used.
+
+The finite inequality for $J$ in Lemma 6.1 was checked using two exact rational calculations. Run both in the repository root with Python 3.10 or later.
+
+~~~sh
+python3 -I -B -S angular_barrier_check.py
+python3 -I -B -S barrier_j_audit.py
+~~~
+
+The first uses degree 50 Bernstein coefficients on dyadic intervals and positive lower estimates for the inverse hyperbolic tangent. It also checks the second polynomial in the proof. The second uses Chebyshev principal values, a separate series bound, and centered Taylor coefficients. Both cover the first sector with 4 intervals of greatest depth 10 and the second with 330 intervals of greatest depth 17. These calculations certify the stated scalar inequalities. They do not check the gauge-field realization, holomorphic comparison or a physical spectral gap.

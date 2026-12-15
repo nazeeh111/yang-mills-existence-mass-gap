@@ -68,6 +68,21 @@ Lengths inside logarithms and the lower endpoint use a fixed length unit. Thus *
 
 The hypotheses connect different Hilbert spaces. Check [spatial slab approximation](paper/axial-lifts.pdf), [thermal continuation](paper/thermal-continuation.pdf), [word matching](paper/phase-words.pdf), [phase continuity](paper/phase-continuity.pdf) and the common point fields and charges on the actual family used. The positive-column argument in Section 6 of the spatial reflection paper gives a direct bounded preparation under its stated assumptions. It needs convergence for fixed orders and the correct adjoints. The [nuclearity comparison](paper/thermal-nuclearity.pdf) gives a separate upper estimate on the local nuclear norm. A [residual entropy formula](paper/variational-entropy.pdf) involves a supremum over prepared laws, which need not equal the designated phase.
 
+## A quantitative upper bound on the thermal trace
+
+Write $p(t,L)=(t L P^2)^{-1}\log Z(t,L,P,P)$ for the unshifted pressure. Suppose that on the original sequence of couplings the difference $p(u,u)-p(P,P)$ is bounded above uniformly for one choice of grid length $u$ in a fixed compact subset of $(0,\infty)$. This is an assumption on the Wilson systems. The [short-period result](paper/periodic-pressure.pdf) gives it under the block and density estimates specified there.
+
+The [two-frame transfer estimate](paper/staggered-traces.pdf) bounds a sixth spectral moment and controls passage to larger covers. The [shifted-trace comparison](paper/shear-cusp.pdf) explains why a positive residual density would be inconsistent with the analytic bounds. The [angular estimate](paper/angular-pressure.pdf) gives the explicit result
+
+$$
+\Phi(t)=\limsup_{P\to\infty}\limsup_{N\to\infty}
+         P^{-3}\log W_{N,P}(t)=O(t^{-1/2500}).
+$$
+
+Here $t$ is inverse temperature in a fixed physical unit. In particular $P^{-3}\log W_{N,P}(P)$ tends to zero in the successive upper limits and $0\le\Psi(t)\le\Phi(t)$. The same power holds for the entropy per spatial volume. For an **energy density** $e$ tending to zero the upper limit of the logarithm per spatial volume of the number of levels below $P^3e$ is $O(e^{1/2501})$. At any fixed **total** energy the limiting logarithm per volume is zero. Neither assertion rules out a sequence of levels tending to zero. Two independent rational programs verify the [polynomial bound](audit/README.md#pressure-bound-at-low-temperature).
+
+This improves the earlier fixed-temperature bound. It still allows the positive $t^{-3}$ term of a massless gas. The [cylinder result](paper/cylinder-cooling.pdf) gives $O(t^{-1})$ under additional thermal Ward and response hypotheses. The gap test above requires a further improvement and a match to a selected physical theory. The [zero-mode calculation](paper/wilson-zero-modes.pdf) explains why an asymptotic at fixed spatial lattice size cannot be used on growing physical boxes without a new uniform estimate.
+
 ## Tests using bounded physical periods
 
 * [A single-length rotation estimate](paper/rotation-gap.pdf) and [three Wilson integrals](paper/wilson-cell.pdf) give a second approach. With the prescribed cell, smearing, extraction, charges and reconstruction, a smallness bound involving sixteen reflected insertions and two unmarked partition functions would yield $m>2^{-25}/h$ at one physical length $h$. The pressure correction is essential. All three integrals use the same original bare coupling and the marked integral uses the original field normalization. The number of links diverges as the cutoff is removed.

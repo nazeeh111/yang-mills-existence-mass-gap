@@ -1,6 +1,6 @@
 # Formal scope and replay
 
-This release has 86 local Lean source files and 476 distinct scheduled axiom reports. The declared dependencies in the recorded build are drawn from the standard Lean axioms *propext*, *Classical.choice* and *Quot.sound*. The local project contains no added axioms or admitted proofs. The following modules cover parts of the analytic arguments, with the input assumptions visible in each statement. A local build does not verify the external gauge-theory construction, its physical interpretation, or the missing positive threshold.
+This release has 96 local Lean source files and 559 distinct scheduled axiom reports. The declared dependencies in the recorded build are drawn from the standard Lean axioms *propext*, *Classical.choice* and *Quot.sound*. The local project contains no added axioms or admitted proofs. The following modules cover parts of the analytic arguments, with the input assumptions visible in each statement. A local build does not verify the external gauge-theory construction, its physical interpretation, or the missing positive threshold.
 
 The toolchain and manifest pin Lean and mathlib at 4.19.0. With the toolchain available, run these commands from this directory.
 
@@ -20,15 +20,21 @@ For a single declaration use the corresponding file with *lake env lean* after b
 | [AlternatingLinks](AlternatingLinks.lean) | 3 | Logarithmic determinant bound on singular values under explicit entry inequalities. |
 | [AmplitudePressure](AmplitudePressure.lean) | 4 | Aggregation, sign selection, band weights and irregular scales. |
 | [AngularDefect](AngularDefect.lean) | 7 | Tensor-index algebra, Abel summation and implications between scalar norm bounds. |
+| [AngularPressure](AngularPressure.lean) | 10 | Frame area, radial weight, change of kernels, arcsine sign, first mode, Bernstein sign test, integer power and final contradiction. Subdivision is checked separately. |
 | [AxialLifts](AxialLifts.lean) | 5 | Twisted transfer, correction, adjoint and quotient-kernel identities. |
 | [CasimirBoundary](CasimirBoundary.lean) | 7 | Noncommutative quotient identities, radial bilinear cancellation, coefficients for tensor representations, Maxwell and chiral tests. |
+| [ConePowers](ConePowers.lean) | 10 | Cone rays, radial comparison, multiplicity compensation, entropy identity, power obstruction and infinitesimal boost identity. |
 | [ConeTail](ConeTail.lean) | 14 | Midpoint, chord, reciprocal and dyadic estimates in the covariance obstruction. |
 | [ConformalBand](ConformalBand.lean) | 6 | Norm estimates and iteration for a positive quadratic form, a symmetric operator and a skew operator satisfying the two indicated commutator hypotheses. |
+| [CrossingPressure](CrossingPressure.lean) | 6 | Half-arc second moment, rectangle cancellation, extension and difference identities and finite entropy estimates. |
 | [CurlWeight](CurlWeight.lean) | 10 | Iteration constant, gradient contradiction, near-supremum transfer, the resolvent estimate and two logarithmic coefficients. |
 | [CurrentMoments](CurrentMoments.lean) | 3 | Weighted completion of squares, absorption and the factorial recurrence for inverse moment bounds. |
 | [CurvatureAverages](CurvatureAverages.lean) | 4 | Group completion, corner algebra, a tangent bound and the scaling of the corner cost. |
 | [CutoffComparison](CutoffComparison.lean) | 4 | Accumulation of errors in cutoff comparisons, a bounded-rank consequence and a heat-trace step. |
+| [CyclicFlux](CyclicFlux.lean) | 12 | Walsh and Ramanujan inequalities, rotated bounds, divisors and counting for integral flux transforms. |
+| [CylinderCooling](CylinderCooling.lean) | 6 | Finite transitions and sums, derivative and discrepancy identities, error bounds and conditional cooling monotonicity. |
 | [DetectorBounds](DetectorBounds.lean) | 7 | Scalar bounds in positive-energy amplification, signal comparison, tensor energy and entropy estimates. |
+| [DiagonalDensity](DiagonalDensity.lean) | 9 | Rates, band widths, identities for total correlation, cost of two references and strict comparison. |
 | [DilutePressure](DilutePressure.lean) | 5 | Signed-band response, binary relative entropy and cell gain. |
 | [ExactActivation](ExactActivation.lean) | 6 | Detector, exponent and conditional entropy budgets. |
 | [ForestSpectrum](ForestSpectrum.lean) | 6 | Two-sided low-weight bounds from two-sided inverse-square heat decay for finite measures, with the zero atom treated separately. |
@@ -55,11 +61,13 @@ For a single declaration use the corresponding file with *lake env lean* after b
 | [PressurePhases](PressurePhases.lean) | 9 | Deficit, signed power, trace and cooling estimates for several states. |
 | [RankPressure](RankPressure.lean) | 4 | Cooling, polynomial comparison and the contribution of the top levels. |
 | [RelativeTrace](RelativeTrace.lean) | 4 | Concavity, finite-scale absorption and propagation of two flux errors. |
+| [RepeatedBridges](RepeatedBridges.lean) | 6 | Cost of the repeated extension, information inequalities, alternating copies and estimates for two boundaries under the stated inputs. |
 | [ResidualEntropy](ResidualEntropy.lean) | 13 | Transfer, heat, gap and limiting estimates for the residual entropy models. |
 | [ResidualInformation](ResidualInformation.lean) | 6 | Row moments, affinity, tiling and resolution estimates. |
 | [RotationGap](RotationGap.lean) | 11 | Split-row spacing, Euclidean iteration, compact and Gaussian energy-compression recurrences, contour estimates and convergence. |
 | [SectorCap](SectorCap.lean) | 6 | Cubic weight optimization, absorption at a circular boundary and the projection error. |
 | [ShapeRigidity](ShapeRigidity.lean) | 7 | Analytic orders of vanishing and their propagation through the specified inequalities. |
+| [ShearCusp](ShearCusp.lean) | 8 | Differentiation of the slit bound, monotonicity, explicit loss, contact inequality and comparison excluding a positive density. |
 | [ShearFlux](ShearFlux.lean) | 9 | Four-dimensional component identities for the curl and translation flux at the level of finite jets. |
 | [ShellTransmission](ShellTransmission.lean) | 6 | Scalar shell estimates and the limit of logarithmic transmission losses under the stated comparisons. |
 | [SliceLocality](SliceLocality.lean) | 4 | Finite mixture comparisons, their moment weights and obstruction to an unnormalized plateau approximation. |
@@ -67,6 +75,7 @@ For a single declaration use the corresponding file with *lake env lean* after b
 | [SpatialCube](SpatialCube.lean) | 2 | A pointwise bound and its passage to a spatial cube under the conditions in the module. |
 | [SpatialTilt](SpatialTilt.lean) | 10 | Ring identities for the double commutator and its product, posterior variational inequality, thermal denominator, column response, two-sign gain and dilution. |
 | [SpectralFlatness](SpectralFlatness.lean) | 3 | Maximum principle from a positive curvature sign above a ceiling, extension from bounded samples on a ray and finite iteration to every order. |
+| [StaggeredTraces](StaggeredTraces.lean) | 7 | Complex overlap estimate, contraction budgets and finite sixth-moment bounds for the weighted factorization. The lattice transfer and limits are separate. |
 | [StressContractions](StressContractions.lean) | 10 | Finite-rank Lorentz contraction identities, scalar coefficients after two divergences and the algebra in the differential inequalities. |
 | [StressHeat](StressHeat.lean) | 7 | Absorption and finite-moment coefficient identities for the rapid envelope and density comparisons. |
 | [StressIndependence](StressIndependence.lean) | 3 | Geometric tail, charge summability and pairing of energy bands. |
@@ -82,6 +91,7 @@ For a single declaration use the corresponding file with *lake env lean* after b
 | [WallPrediction](WallPrediction.lean) | 5 | The transverse polarization, summability transfer, finite probability score and discrete strip minimization. |
 | [WilsonCell](WilsonCell.lean) | 7 | Pressure secants, four coordinate replacements, the two-shape bound and an induction for attainable divisors. |
 | [WilsonCounts](WilsonCounts.lean) | 5 | Dimension, rank, cost and averaged-cost inequalities in the counting argument. |
+| [WilsonZeroModes](WilsonZeroModes.lean) | 9 | Dispersion modes, curvature and mean penalties, interlacing, deficit and fixed-level heat estimates. |
 | [WindowPropagation](WindowPropagation.lean) | 2 | Relative lower-bound propagation through the specified sequence of ultraviolet windows. |
 | [WindowTransfer](WindowTransfer.lean) | 8 | Chebyshev lower bound and spectral passage for a signed-energy variable with a positive measure. |
 
