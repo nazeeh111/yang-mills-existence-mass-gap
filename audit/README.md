@@ -4,7 +4,7 @@
 
 ## Checked inventory
 
-The snapshot includes 128 standalone AMS articles, 2178 rendered pages, 375 finite control programs, and 559 local axiom reports across 96 Lean files. The eight earlier articles and historical experimental data retain their original scope.
+The snapshot includes 146 standalone AMS articles, 2477 rendered pages, 447 finite control programs, and 742 local axiom reports across 114 Lean files. The eight earlier articles and historical experimental data retain their original scope.
 
 ## What to replay
 
@@ -50,3 +50,20 @@ python3 -I -B -S barrier_j_audit.py
 ~~~
 
 The first uses degree 50 Bernstein coefficients on dyadic intervals and positive lower estimates for the inverse hyperbolic tangent. It also checks the second polynomial in the proof. The second uses Chebyshev principal values, a separate series bound, and centered Taylor coefficients. Both cover the first sector with 4 intervals of greatest depth 10 and the second with 330 intervals of greatest depth 17. These calculations certify the stated scalar inequalities. They do not check the gauge-field realization, holomorphic comparison or a physical spectral gap.
+
+## Spatial gradients and Gaussian observations
+
+The [Gaussian comparison](../paper/paired-walls.pdf) was checked separately for [martingale squares](reviews/paired-martingale-return.md), [the nonstationary chain](reviews/paired-chain-return.md) and [the sharpness examples](reviews/paired-cost-return.md). The exact and numerical programs distinguish the matrix optimization from the homogeneous limiting coefficient.
+
+For the [spatial gradient theorem](../paper/spatial-dirichlet.pdf), see the [bridge calculation](reviews/horizon-bridge-return.md), [physical matching](reviews/horizon-matching-return.md) and [conditional coupling](reviews/horizon-coupling-return.md). The controls include distinct tilted and unweighted cases, the two temporal interfaces and conditional residual terms. The proof and the code do not establish the strict inequality in physical units.
+
+The two independent winding programs have distinct release names. The pressure specialist's original is [bianchi_winding_check.py](../bianchi_winding_check.py). The separate momentum check appears as [bianchi_winding_audit.py](../bianchi_winding_audit.py). References in the reports retain the original working names. In the terminal variance examples the arbitrary binary prior is a mathematical control, separate from the Wilson law.
+
+~~~sh
+python3 -I -B paired_wall_check.py
+python3 -I -B paired_chain_audit.py
+python3 -I -B horizon_coupling_check.py
+python3 -I -B horizon_bridge_check.py
+python3 -I -B horizon_matching_audit.py
+python3 -I -B compressed_path_check.py
+~~~

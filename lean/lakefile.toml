@@ -1,5 +1,5 @@
 name = "rectangular-weights"
-defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction", "InfraredDoubling", "TransverseWeight", "SpectralFlatness", "CasimirBoundary", "SliceLocality", "CurrentMoments", "VirialSample", "PositiveRays", "CurvatureAverages", "AngularDefect", "RelativeTrace", "SmoothGauge", "RotationGap", "PolarDomain", "DetectorBounds", "PosteriorInformation", "ShellTransmission", "LocalEnergy", "WilsonCell", "CurlWeight", "PeriodicPressure", "StressHeat", "StressMoments", "ConeTail", "LangevinWaves", "LocalComparison", "PressurePhases", "ResidualEntropy", "SurfaceStatic", "DilutePressure", "PosteriorDistance", "HistoryInformation", "StressIndependence", "NuclearObservations", "SurfaceEntropy", "PinskerTower", "ThermalSeparation", "ThermalCrossing", "AmplitudePressure", "SectorCap", "PhaseWords", "RankPressure", "ExactActivation", "LocalPreparations", "ResidualInformation", "OverlappingStrips", "AxialLifts", "VariationalWilson", "PhaseContinuity", "SpatialTilt", "MagneticPlateau", "ThermalNuclearity", "CyclicFlux", "StaggeredTraces", "WilsonZeroModes", "ShearCusp", "CrossingPressure", "CylinderCooling", "RepeatedBridges", "AngularPressure", "DiagonalDensity", "ConePowers"]
+defaultTargets = ["RectangularWeights", "EventDistance", "FisherBound", "WallContraction", "SweepMoment", "LayerBound", "WardVariance", "UVTail", "CubicDetection", "PhaseSupport", "TimeVariation", "ThreeStateBridge", "PeriodicTrace", "ReplicaSwitch", "EscapeTime", "WardStrip", "WardSpectrum", "ShearFlux", "MagneticFloor", "WindowTransfer", "ShapeRigidity", "WilsonCounts", "AlternatingLinks", "LevelResponse", "PerimeterOffsets", "CutoffComparison", "ForestSpectrum", "AdaptiveWilson", "SpatialCube", "WindowPropagation", "ConformalBand", "StressContractions", "WallPrediction", "InfraredDoubling", "TransverseWeight", "SpectralFlatness", "CasimirBoundary", "SliceLocality", "CurrentMoments", "VirialSample", "PositiveRays", "CurvatureAverages", "AngularDefect", "RelativeTrace", "SmoothGauge", "RotationGap", "PolarDomain", "DetectorBounds", "PosteriorInformation", "ShellTransmission", "LocalEnergy", "WilsonCell", "CurlWeight", "PeriodicPressure", "StressHeat", "StressMoments", "ConeTail", "LangevinWaves", "LocalComparison", "PressurePhases", "ResidualEntropy", "SurfaceStatic", "DilutePressure", "PosteriorDistance", "HistoryInformation", "StressIndependence", "NuclearObservations", "SurfaceEntropy", "PinskerTower", "ThermalSeparation", "ThermalCrossing", "AmplitudePressure", "SectorCap", "PhaseWords", "RankPressure", "ExactActivation", "LocalPreparations", "ResidualInformation", "OverlappingStrips", "AxialLifts", "VariationalWilson", "PhaseContinuity", "SpatialTilt", "MagneticPlateau", "ThermalNuclearity", "CyclicFlux", "StaggeredTraces", "WilsonZeroModes", "ShearCusp", "CrossingPressure", "CylinderCooling", "RepeatedBridges", "AngularPressure", "DiagonalDensity", "ConePowers", "FiniteQuotient", "PlaquetteInverse", "SublinearPressure", "TreePressure", "ShiftedSpectra", "RankOneTransfer", "CylinderLines", "PressureChords", "BianchiWinding", "BridgeFisher", "OrbitHeat", "SliceRevelation", "GaugeHeat", "CompressedPath", "CommonObservations", "SeamPressure", "PairedWalls", "SpatialDirichlet"]
 
 [[lean_lib]]
 name = "RectangularWeights"
@@ -290,3 +290,57 @@ name = "DiagonalDensity"
 
 [[lean_lib]]
 name = "ConePowers"
+
+[[lean_lib]]
+name = "FiniteQuotient"
+
+[[lean_lib]]
+name = "PlaquetteInverse"
+
+[[lean_lib]]
+name = "SublinearPressure"
+
+[[lean_lib]]
+name = "TreePressure"
+
+[[lean_lib]]
+name = "ShiftedSpectra"
+
+[[lean_lib]]
+name = "RankOneTransfer"
+
+[[lean_lib]]
+name = "CylinderLines"
+
+[[lean_lib]]
+name = "PressureChords"
+
+[[lean_lib]]
+name = "BianchiWinding"
+
+[[lean_lib]]
+name = "BridgeFisher"
+
+[[lean_lib]]
+name = "OrbitHeat"
+
+[[lean_lib]]
+name = "SliceRevelation"
+
+[[lean_lib]]
+name = "GaugeHeat"
+
+[[lean_lib]]
+name = "CompressedPath"
+
+[[lean_lib]]
+name = "CommonObservations"
+
+[[lean_lib]]
+name = "SeamPressure"
+
+[[lean_lib]]
+name = "PairedWalls"
+
+[[lean_lib]]
+name = "SpatialDirichlet"

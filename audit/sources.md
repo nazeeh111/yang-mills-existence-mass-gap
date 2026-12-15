@@ -36,3 +36,13 @@ The [construction guide](https://github.com/yang-mills-group/YM/blob/319ecd52742
 * The [review of Nair's result](physics-scope.md) concerns a theory in two spatial dimensions. The required spatial dimension is three. The [separate six-author record](https://www.preprints.org/manuscript/202611.1282/v4) concerns a test for SU(2). An implication requiring a small thermal ratio does not prove the needed upper estimate along the calibrated trajectory.
 
 The decisive requirement remains a strictly positive physical edge and a nontrivial finite-energy sector in a single admissible theory for each group. A sampler rate, a thermodynamic average over phases or the spectrum of charged sources alone does not answer that question.
+
+## Further checks on 15 December 2026
+
+The [Clay register](https://www.claymath.org/millennium/yang-mills-the-maths-gap/) still marks the problem unsolved. The [official text on page 6](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6) requires a finite threshold, a nontrivial theory in four dimensions and the stated strength of axioms for every compact simple group.
+
+* The [AIRR record of a Lean proof for lattice SU(k)](https://airr.science/papers/ARR-2026-3D3MXHMDWF9XV8G8/) limits its reported bound to strong coupling and fixed spacing. The stated uniformity in volume does not include cutoff removal. This is a scope check of the record. We did not independently compile this external development.
+* The [AIRR record of a Witten Laplacian reduction](https://airr.science/papers/ARR-2026-46C3FRWKDN91YBNR/) expressly retains four hypotheses, a bound on lattice size and an energy in lattice units. The record leaves the infinite-volume continuum question outside the claim. We have not assumed its four inputs.
+* The [four-author cube criterion, version 7](https://hexagonmath.org/pdf/2610.00341v7#page=1), separates a strong-coupling result from the additional estimate needed on a physical cube. That estimate remains a condition in this version. The first page of [version 5](https://hexagonmath.org/pdf/2610.00341v5#page=1) also states the limitation. The separate six-author proposal is discussed in [the physics audit](physics-scope.md).
+
+Our new tests on paired Wilson slices retain the common extraction, projected physical comparison, convergence to the specified character, the dense family of words and the vacuum assumptions. The exact limits required are given in [Section 6 of the spatial gradient paper](../paper/spatial-dirichlet.pdf). The local Lean modules cover selected algebraic implications. No proof of a positive energy margin on the calibrated trajectory is reported.

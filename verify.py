@@ -104,7 +104,10 @@ def controls(cache=None):
 def check_lean_log(output, expected):
     check(not re.search(r"(?:^|\s)(warning|error):|sorryAx|native_decide", output, re.M),
           "Lean diagnostics or unverified declaration in the build")
-    hits = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]", output)
+    # Lean prints a separate sentence for proofs with no axiom dependencies.
+    hits = re.findall(
+        r"'([^'\r\n]+)' (?:depends on axioms:\s*\[([^\]]*)\]|does not depend on any axioms)[ \t]*$",
+        output, re.M)
     check(len(hits) == expected, f"Expected {expected} axiom reports, found {len(hits)}")
     check(len(set(name for name, _ in hits)) == len(hits), "Duplicate Lean reports")
     for name, axes in hits:

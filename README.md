@@ -101,6 +101,36 @@ The verified implication of the hierarchy and charge inputs gives $\sum_n n(W_n^
 
 At each fixed lag first keep the finite filters, volume selectors and physical supports fixed. Use the specified cutoff extraction at fixed period, then the period extraction, then the prescribed character approximation. Local projections, angular multipliers and spectral limits are justified by the relevant theorem. The lag $2na$ grows in physical time only after the fixed-lag identities. There is no exchange of a long-time limit with removal of the cutoff.
 
+## A spatial gradient test on the original periodic measure
+
+The [Dirichlet form theorem](paper/spatial-dirichlet.pdf) gives a sufficient estimate that tests an entire family of observables. Fix a physical grid $d$, an energy cap $\Lambda$ with $d\Lambda<\pi$ and a band $0<p_0<|\mathbf p|<p_1<\Lambda$. Use the original Wilson four-torus at mesh $\varepsilon$, side $P$ and inverse coupling $\beta(P,\varepsilon)$. Move both slices fixed by a time reflection inward for $K=nd/\varepsilon$ steps. Let $\lambda_0(n,P,\varepsilon)$ be the infimum of the spatial gradient energy divided by the variance for sums of gauge-invariant functions of the two opposed one-step bonds at each position in these strips. The subscript zero means that advancing links receive zero gradient weight. Project to the prescribed band of grid translations.
+
+A sufficient **missing estimate** is
+
+$$
+ L_0=\limsup_{n\to\infty}\limsup_{P\to\infty}\limsup_{\varepsilon\downarrow0}
+   \frac{\lambda_0(n,P,\varepsilon)}{\beta(P,\varepsilon)\varepsilon^2}
+ >p_0^2 .
+$$
+
+The limits use the same extraction as the unweighted reflected cylinder moments. Under the explicit matching, selection and totality hypotheses of Section 6, for $p_0<E_*<\Lambda$ with $E_*^2<L_0$ this would imply $\sqrt{E_*^2-p_0^2}\le m<\infty$ in the designated physical theory. The proof excludes an open band on a dense family. Nonnegative squared norms in the mixture pass to the specified character through the filtered Gram limits even when its probability is zero. Lorentz covariance then excludes every nonzero forward spectral point below the mass bound.
+
+At finite parameters $b_0$ and $b_K$ denote the two extreme norms of the conditional expectations of the marked packet. For $b_0>0$, writing $S=\log(b_K/b_0)$, the proved inequality is
+
+$$
+ S(S+2)\ge 4K^2\,\operatorname{arsinh}^2\sqrt{\lambda_0/(4\beta)} .
+$$
+
+A Gaussian chain attains the limiting coefficient. The unconditional spatial estimate in Section 5 and the [adjacent distribution comparison](paper/compressed-path.pdf) are uniform in the length of the strips. Their lower bounds are exponentially small in spatial lattice volume at fixed inverse coupling. They do not give the strict inequality above.
+
+A distinct [selected prediction test](paper/paired-walls.pdf) uses the same phase on all cylinders. Its finite covariance inequality has an exact remainder of three nonnegative terms. The physical test in Section 5 requires a strict upper bound on a variance-weighted covariance integral. The [stationary observation identity](paper/seam-pressure.pdf), [single-step reduction](paper/rank-one-transfer.pdf) and [stationary cylinder comparison](paper/cylinder-lines.pdf) require their own spectral matching in a continuum application.
+
+## Observation estimates for the pressure
+
+The [common observation formula](paper/common-observations.pdf) uses identical records on a connected temporal cover and disjoint copies. It controls both ends of a signed integral. The [local inverse](paper/plaquette-inverse.pdf) and [winding bound](paper/bianchi-winding.pdf) account for the central ambiguity and the differential of the plaquette map. [Finite quotient observations](paper/finite-quotient.pdf), [sublinear precision](paper/sublinear-pressure.pdf) and [sparse line transports](paper/tree-pressure.pdf) reduce the remaining interval further under their respective size and coupling hypotheses.
+
+The [thermal slab calculation](paper/bridge-fisher.pdf), [one-link observations](paper/slice-revelation.pdf), [heat on a gauge graph](paper/gauge-heat.pdf) and [orbit information estimate](paper/orbit-heat.pdf) give separate conditions for cooling. The information about a remote slice can vanish while information about the observed orbit diverges. The required bound on growth of the prediction gradients up to that heat time is open. [Three-period tests](paper/pressure-chords.pdf) and [shifted spectra](paper/shifted-spectra.pdf) give further comparisons and examples.
+
 ## Other ways to test the conclusion
 
 * [Selected-phase correlations](paper/phase-threshold.pdf) require a common positive exponent on a determining family. The constants and onset times can depend on the word. The [marker construction](paper/marker-cost.pdf) explains the possible cost at a character of probability zero.
