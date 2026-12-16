@@ -155,6 +155,28 @@ For fixed lattice data, [Gaussian frames](paper/gaussian-frames.pdf) give a simu
 
 For the Wilson law, [first visits](paper/bridge-block.pdf), [dyadic transport](paper/dyadic-bridges.pdf) and [three replicas](paper/replica-bridges.pdf) give successive comparisons to the ground projection. In the last comparison the absolute logarithm of the ratio is bounded by $C H^3\beta^{-1/4}$ for compact connected semisimple groups at large $\beta$, $H\ge C\beta^{3/2}$ and powers at least $C\beta^{15/4}$. For nonzero momentum there is a [translated endpoint comparison](paper/moving-front.pdf) with a [variance bound for strips](paper/translated-strip.pdf). Under the indicated growth assumptions the translation has logarithmic cost $C H^3\beta^{-1/2}(\log\beta)^{9/2}$. These costs grow when the regulator is removed on the logarithmically tuned sequence. Neither bound supplies the strict physical inequality above.
 
+## A short circle and the low spectrum
+
+Consider the gauge-projected isotropic $\mathrm{SU}(q)$ Wilson transfer on a spatial torus of sides $H,H,R$ in lattice units. Here $H$ denotes a period. Divide by the top eigenvalue and use energies per lattice time step. Take fixed $q$, $\beta\to\infty$, $4\mid H$, $H\ge C\beta$ and
+
+$$R^4\log^{20/3}(2\beta)=o(\beta).$$
+
+Let $E_a$ be the first energy in each nontrivial center character in the short direction and put $S=H^2\sqrt\beta/R^2$. The [interface estimate](paper/sharp-interface.pdf) and the [cyclic comparison](paper/cyclic-interface.pdf) give
+
+$$
+-\log E_a=(d_R+o(1)) S,\qquad
+-\log E_{\rm gap}=(d_R+o(1))S,\qquad
+E_{\rm inv}\ge \exp[-o(S)].
+$$
+
+Here $E_{\rm inv}$ is the first positive center-invariant energy. There are precisely $q$ levels, including the vacuum, below $\exp(-c S)$ for suitable fixed $c>0$. The integral $d_R$ is specified in the interface paper. As $R\to\infty$ it tends to $(2\pi^2/3)\sqrt{2/3}(q-1)/q$. [Ratios of splittings](paper/center-cycle.pdf) use additional crossing estimates. The [fixed-circle Hamiltonian result](paper/neutral-volume.pdf) uses continuous time and its own couplings.
+
+The distinction between a global center character and a local field is essential. A [winding observable](paper/center-levels.pdf) can detect charged levels. Center-invariant observables applied to the periodic ground state have zero component in those characters. A [compression to one disk](paper/center-pairing.pdf) compares many levels and resolves a contribution from the variance of phase means. Identifying the designated four-dimensional phase requires more.
+
+The [pressure upper bound](paper/holonomy-pressure.pdf) and [lower comparison](paper/cold-bridges.pdf) recover the leading free thermal coefficient in a growing short-period regime. On the logarithmically tuned trajectory with spacing $a$, the above range forces $aR\to0$. A fixed physical inverse temperature instead needs $R$ of order $1/a$, with large physical times taken after cutoff removal. In addition, physical energies require division by $a$. Neither the lower bound for $E_{\rm inv}$ nor the comparison of the small energies supplies the uniform physical interval required here.
+
+The [harmonic extension](paper/harmonic-transfer.pdf) reduces the logarithmic error in comparison to the ground projection to $C H^3\beta^{-1}\log^9\beta$ on the cube for $H\ge C\beta^{42}$ and time lengths at least $C\beta^{39}$. The error is still extensive. The [local Maxwell estimate](paper/coulomb-score.pdf) concerns smooth probes in boxes on scales that also shrink in physical units.
+
 ## Observation estimates for the pressure
 
 The [common observation formula](paper/common-observations.pdf) uses identical records on a connected temporal cover and disjoint copies. It controls both ends of a signed integral. The [local inverse](paper/plaquette-inverse.pdf) and [winding bound](paper/bianchi-winding.pdf) account for the central ambiguity and the differential of the plaquette map. [Finite quotient observations](paper/finite-quotient.pdf), [sublinear precision](paper/sublinear-pressure.pdf) and [sparse line transports](paper/tree-pressure.pdf) reduce the remaining interval further under their respective size and coupling hypotheses.

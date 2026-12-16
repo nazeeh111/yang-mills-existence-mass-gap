@@ -37,6 +37,12 @@ The coordinating agent developed the homogeneous Sobolev lifting theorem, extens
 
 The Wilson and relative trace specialists developed the three-replica comparison jointly. The Wilson specialist constructed the cyclic permutation and the averaged kernel comparison. The relative trace specialist developed the causal gauge and its triangular use with the temporal links. The coordinating agent supplied the required higher-moment frame theorem and checked the transformation. The block specialist developed the translated-strip comparison. The momentum specialist developed the one-bond contraction, the fixed-size momentum expansion and its mixed Fourier sign proof. The other specialists checked the different ingredients as detailed in the article records.
 
+## Short-circle estimates
+
+The coordinating agent developed the rectangular Wilson pressure comparison, Gaussian trial variables, tilted transfer and conjugation estimate, the argument for prescribed labels and the winding-trace spectral test in [Wilson circles](../paper/wilson-circles.pdf) and [center levels](../paper/center-levels.pdf). The momentum, Wilson, spatial and relative trace specialists reviewed these estimates. The momentum specialist subsequently obtained the comparison with the full compact potential and a wider range of periods.
+
+The coordinating agent developed [the background lower bound](../paper/cold-bridges.pdf), the pinned determinant estimate, the sharp action, all-duration crossing argument, binary product estimates and [interface paper](../paper/sharp-interface.pdf). The momentum and Wilson specialists also derived pressure refinements. The momentum specialist proposed the Neumann estimate. The spatial specialist supplied long transports, the geometric comparison for the potential and the dyadic correction, the latter also derived by the coordinating and relative trace agents. The Wilson specialist contributed the comparison across the center, the ordered-level tests and the analysis of the relative rates. The relative trace specialist developed the cyclic entropy method. The recovery specialist checked the frozen cyclic source, proofs and dependencies after interruption. Their records below give further details.
+
 ## Specialist records
 
 The following records preserve the detailed division of work across manuscripts. References to intermediate files, source hashes or review packets pertain to the version checked. The release inventory identifies the final files.

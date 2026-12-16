@@ -4,7 +4,7 @@
 
 The order follows the argument from the continuum target to Wilson estimates and comparison models. Successive refinements of a bound share one research objective. The list is a map of dependencies and scope, without a count of independent discoveries.
 
-This snapshot lists 155 standalone AMS articles and 2670 pages. See the [verification record](audit/README.md), [source audit](audit/sources.md) and [historical work](earlier-investigation.md).
+This snapshot lists 170 standalone AMS articles and 2986 pages. See the [verification record](audit/README.md), [source audit](audit/sources.md) and [historical work](earlier-investigation.md).
 
 ## The full spectrum and the trace
 
@@ -104,6 +104,26 @@ This snapshot lists 155 standalone AMS articles and 2670 pages. See the [verific
 | [Sparse spatial walls in weakly coupled Wilson theory](paper/sparse-walls.pdf) | Conditions on a sparse grid of spatial walls and estimates the remaining link law. | [TeX](paper/sparse-walls.tex) · [Archive](paper/arxiv/sparse-walls.tar.gz) · 17 pp. |
 | [Conditional variances and separated action correlations on Wilson tori](paper/wall-variance.pdf) | Separates local conditional noise from physical separated action correlations on Wilson tori. | [TeX](paper/wall-variance.tex) · [Archive](paper/arxiv/wall-variance.tar.gz) · 16 pp. |
 | [A gapless stress tensor limit of isotropic Wilson plaquettes](paper/wilson-maxwell.pdf) | A different sequence of isotropic Wilson couplings yields gapless Maxwell stress correlations. It does not test the calibrated trajectory. | [TeX](paper/wilson-maxwell.tex) · [Archive](paper/arxiv/wilson-maxwell.tar.gz) · 16 pp. |
+
+## Wilson transfers with a short circle
+
+| Article | Result and scope | Files |
+|---|---|---|
+| [Wilson pressure on rectangular tori and a growing short circle](paper/wilson-circles.pdf) | Compares pressure on rectangular tori with its free value for compact connected groups. A tilt controls holonomies along the short circle. | [TeX](paper/wilson-circles.tex) · [Archive](paper/arxiv/wilson-circles.tar.gz) · 20 pp. |
+| [Flat comparison gauges on lattice and continuum tori](paper/flat-comparison.pdf) | Critical gauges near a flat lattice field in all dimensions above two, a two-dimensional weak estimate and the corresponding classical estimates on continuum tori. | [TeX](paper/flat-comparison.tex) · [Archive](paper/arxiv/flat-comparison.tar.gz) · 20 pp. |
+| [Wilson pressure and the compact holonomy potential on four-dimensional tori](paper/holonomy-pressure.pdf) | A comparison with the lattice one-loop potential with relative coefficient tending to one. At growing integer period R this gives the free pressure coefficient when R⁴ log(2β)²⁰ᐟ³ = o(β). | [TeX](paper/holonomy-pressure.tex) · [Archive](paper/arxiv/holonomy-pressure.tar.gz) · 27 pp. |
+| [Harmonic coordinates for powers of the Wilson transfer](paper/harmonic-transfer.pdf) | A bound on the absolute log ratio to the ground projection of order H³ β⁻¹ log⁹ β on sufficiently large cubes. Includes arbitrary endpoints and a lower bound on the time length. | [TeX](paper/harmonic-transfer.tex) · [Archive](paper/arxiv/harmonic-transfer.tar.gz) · 31 pp. |
+| [Joint densities of rectangular Wilson holonomies](paper/rectangle-density.pdf) | Joint Gaussian and near-Haar bounds for separated Wilson rectangles. The transverse separation grows as the square root of the shorter side. | [TeX](paper/rectangle-density.tex) · [Archive](paper/arxiv/rectangle-density.tar.gz) · 14 pp. |
+| [Gauge estimates on open slabs of Wilson lattices with a short circle](paper/seam-slab.pdf) | Uniform tail and exponential tilt bounds for tangential gauges and crossed plaquettes on selected layers of periodic Wilson slabs. | [TeX](paper/seam-slab.tex) · [Archive](paper/arxiv/seam-slab.tar.gz) · 11 pp. |
+| [Long transports on open Wilson slabs](paper/long-seam.pdf) | One gauge controls straight transports of many lengths on frequent slices of open paths. The length used for the proof is capped to treat arbitrary short-direction periods. | [TeX](paper/long-seam.tex) · [Archive](paper/arxiv/long-seam.tar.gz) · 15 pp. |
+| [Local estimates for smooth curvature tests in four-dimensional Wilson theory](paper/coulomb-score.pdf) | A simultaneous local estimate of the linear Maxwell pairing with smooth tests up to side β to a power strictly below 3/7. Includes joint failure probabilities. | [TeX](paper/coulomb-score.tex) · [Archive](paper/arxiv/coulomb-score.tar.gz) · 24 pp. |
+| [Electric center sectors of the Wilson transfer on a short spatial circle](paper/center-levels.pdf) | Small energy in each charged center sector, detected by a single winding trace. A converse bound is uniform in the short length. | [TeX](paper/center-levels.tex) · [Archive](paper/arxiv/center-levels.tar.gz) · 14 pp. |
+| [Low-action bridges and the first gap of the Wilson transfer](paper/cold-bridges.pdf) | Lower bounds on Wilson kernels with a background, a uniform lower pressure comparison and estimates on center gaps from interpolated backgrounds. | [TeX](paper/cold-bridges.tex) · [Archive](paper/arxiv/cold-bridges.tar.gz) · 24 pp. |
+| [Sharp tunneling exponents for the Wilson transfer](paper/sharp-interface.pdf) | An explicit action gives the leading logarithm of center splittings. The two-sided result for SU(q) has a wider one-sided range used below. | [TeX](paper/sharp-interface.tex) · [Archive](paper/arxiv/sharp-interface.tar.gz) · 21 pp. |
+| [Cyclic entropy bounds for tunneling in lattice gauge theory](paper/cyclic-interface.pdf) | Coupling of periodic measures gives the matching logarithmic bound in the wider range. Exactly q low levels occur for SU(q). The general group statement requires a separate estimate for prescribed bad edges. | [TeX](paper/cyclic-interface.tex) · [Archive](paper/arxiv/cyclic-interface.tar.gz) · 38 pp. |
+| [Center conditioning and spectral pairing for lattice gauge transfers](paper/center-pairing.pdf) | Under joint control of local defects, compares ordered levels with a transfer compressed to one disk of the mean winding trace. Resolves the variance of phase means in a limit of periodic correlations. | [TeX](paper/center-pairing.tex) · [Archive](paper/arxiv/center-pairing.tar.gz) · 17 pp. |
+| [Relative tunneling energies and a cycle process for the Wilson transfer](paper/center-cycle.pdf) | Given local, spectral and crossing estimates, obtains the sine-squared ratios and a nearest-neighbor process on the center at the time scale of the first splitting. | [TeX](paper/center-cycle.tex) · [Archive](paper/arxiv/center-cycle.tar.gz) · 14 pp. |
+| [Center sectors and exponentially small gaps on a short spatial circle](paper/neutral-volume.pdf) | A continuous-time lattice Hamiltonian with a fixed short circle has inverse gap of logarithmic order J¹ᐟ⁴ Hᵈ at strong magnetic coefficient J. Includes an adjoint-field variant. | [TeX](paper/neutral-volume.tex) · [Archive](paper/arxiv/neutral-volume.tar.gz) · 26 pp. |
 
 ## Thermal estimates and conditional gap criteria
 
